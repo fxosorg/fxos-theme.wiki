@@ -2,8 +2,9 @@ GitHub に push したら Hook で自動的に http://beta.fxos.org/ のテー�
 
 beta.fxos.org ではいくつかの操作を行うための URL を用意しています。
 
-* http://beta.fxos.org/admin/gitpull.php
+* http://mz-community.naist.jp/admin/beta.fxos.org/github/pull-theme
   * fxos-theme ディレクトリで  git pull
+  * WebHook にて PUSH 後に自動呼び出しされます
 * http://beta.fxos.org/admin/gitreset.php
   * fxos-theme ディレクトリで git reset .
 * http://beta.fxos.org/admin/taillog.php
